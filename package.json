@@ -1,0 +1,37 @@
+{
+  "name": "@arco-agency/skillchain",
+  "version": "0.1.0",
+  "description": "Supply-chain toolkit for agent capabilities: validate, scan, budget, lock and install Agent Skills and MCP servers.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://github.com/arco-agency/skillchain",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/arco-agency/skillchain.git"
+  },
+  "bin": {
+    "skillchain": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "bun run src/cli.ts",
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "bun test",
+    "check": "bun run typecheck && bun test"
+  },
+  "dependencies": {
+    "yaml": "^2.6.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "typescript": "^5.7.2"
+  }
+}
